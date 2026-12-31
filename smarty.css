@@ -1,0 +1,25 @@
+body {
+    background-image: url("assets/background.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no repeat;
+    min-height: 100vh;
+
+    cursor: none;
+}
+
+.cursor {
+    width: 35px;
+    height: auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    transform: translate(-50%, -50%); /* Centers the image on the mouse tip */
+    transition: transform 0.1s ease-out;
+    z-index: 9999;
+}
+
+.cursor.clicking {
+    transform: translate(-50%, -50%) scale(0.8) rotate(-15deg);
+  }
